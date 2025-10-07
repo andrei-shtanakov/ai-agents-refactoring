@@ -1,0 +1,20 @@
+[project]
+name = "ai-agents-refactoring"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.18.0",
+    "libcst>=1.1.0",
+    "openai>=1.0.0",
+    "pyautogen>=0.2.0",
+    "pydantic>=2.0.0",
+    "pysonar>=1.2.0.2419",
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+    "python-dotenv>=1.0.0",
+    "pyyaml>=6.0",
+    "requests>=2.31.0",
+    "rope>=1.11.0",
+]

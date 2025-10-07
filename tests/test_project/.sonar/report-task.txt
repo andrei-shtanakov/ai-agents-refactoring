@@ -1,0 +1,6 @@
+projectKey=ai-agents-refactoring
+serverUrl=http://localhost:9000
+serverVersion=25.9.0.112764
+dashboardUrl=http://localhost:9000/dashboard?id=ai-agents-refactoring
+ceTaskId=e3d56f67-a103-4c7d-aacc-b7f20ab47c68
+ceTaskUrl=http://localhost:9000/api/ce/task?id=e3d56f67-a103-4c7d-aacc-b7f20ab47c68

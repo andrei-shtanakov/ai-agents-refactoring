@@ -1,0 +1,32 @@
+llm:
+  provider: "openai"  # openai | anthropic
+  model: "gpt-4"
+  api_key: "${OPENAI_API_KEY}"
+  temperature: 0.3
+
+sonarqube:
+  url: "http://localhost:9000"
+  token: "${SONAR_TOKEN}"
+  project_key: ""
+
+execution:
+  mode: "interactive"  # interactive | automatic | dry-run
+  max_iterations: 10
+  retry_on_failure: 3
+
+priorities:
+  - "CRITICAL"
+  - "BLOCKER"
+  - "MAJOR"
+  - "MINOR"
+
+issue_types:
+  enabled:
+    - "naming"
+    - "complexity"
+    - "duplication"
+
+logging:
+  level: "INFO"
+  format: "jsonl"
+  directory: "logs"
